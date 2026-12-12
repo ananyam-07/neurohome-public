@@ -1,0 +1,11 @@
+# Hosted demo: no Bluetooth or serial packages. Versions match the ones that saved the ML models.
+fastapi==0.162.5
+uvicorn==0.54.0
+websockets==16.1.1
+python-multipart==0.0.32
+pydantic==2.14.4
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib==1.6.0

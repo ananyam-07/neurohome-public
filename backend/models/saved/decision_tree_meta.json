@@ -1,0 +1,98 @@
+{
+  "algorithm": "Decision Tree",
+  "feature_cols": [
+    "mean_amplitude",
+    "rms",
+    "variance",
+    "std_dev",
+    "peak_to_peak",
+    "alpha_power",
+    "beta_power",
+    "theta_power",
+    "delta_power",
+    "total_power",
+    "relative_alpha",
+    "relative_beta",
+    "alpha_beta_ratio",
+    "iapf",
+    "alertness_score"
+  ],
+  "classes": [
+    "ALERT",
+    "RELAXED"
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": [
+      [
+        25,
+        0
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "normalized_confusion_matrix": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "labels": [
+      "ALERT",
+      "RELAXED"
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 50.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 50.0
+      }
+    },
+    "feature_importance": {
+      "mean_amplitude": 0.0,
+      "rms": 0.0,
+      "variance": 0.0,
+      "std_dev": 0.0,
+      "peak_to_peak": 0.0,
+      "alpha_power": 0.0,
+      "beta_power": 0.0,
+      "theta_power": 0.0,
+      "delta_power": 0.0,
+      "total_power": 0.0,
+      "relative_alpha": 0.0,
+      "relative_beta": 1.0,
+      "alpha_beta_ratio": 0.0,
+      "iapf": 0.0,
+      "alertness_score": 0.0
+    }
+  }
+}

@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+logs/
+tools/
+backup_before_hw_fix/
+# Personal EEG recordings and calibration: only the generated sample data is published
+datasets/*.json
+datasets/raw/*
+datasets/processed/*
+!datasets/raw/SESSION_20261124_Benchmark_Run_raw.csv
+!datasets/processed/training_features_dataset.csv
+
+!datasets/processed/training_features_dataset_extended_15186.csv
